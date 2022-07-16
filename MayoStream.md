@@ -63,12 +63,12 @@ __Requit:__
 }
 ```
 Renvoie: 
-### __Si existante__
+### __Si vidéo reçu__
 `status:200`
 ```txt
 Ok !
 ```
-### __Si inexistante__ 
+### __Si vidéo manquante__ 
 `status:401`
 ```json
 {
