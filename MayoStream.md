@@ -59,7 +59,8 @@ Error: ENOENT: no such file or directory
 __Requit:__
 ```json
 {
-  "file" : "ici, le fichier vidéo"
+  "file" : "ici, le fichier vidéo",
+  "name" : "Nom de la vidéo"
 }
 ```
 Renvoie: 
@@ -73,6 +74,13 @@ Ok !
 ```json
 {
   "error": "Don't have video"
+}
+```
+### __Si body.name manquant__
+`Status:401`
+```json
+{
+  "error" : "no data detected"
 }
 ```
 ## Recevoir les vidéos correspondant à une recherche
