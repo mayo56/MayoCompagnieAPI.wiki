@@ -96,7 +96,7 @@ Renvoie:
 }
 ```
 ### __Si rien ne correspond__ 
-`status:401`
+`status:200`
 ```json
 {
   "noVideo": "Aucune vidéo trouvé."
