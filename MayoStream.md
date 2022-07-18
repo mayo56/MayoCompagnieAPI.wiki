@@ -75,3 +75,30 @@ Ok !
   "error": "Don't have video"
 }
 ```
+## Recevoir les vidéos correspondant à une recherche
+`GET`
+```
+/stream/search/:name
+```
+Renvoie: 
+### __Si vidéos correspondant au nom__
+`status:200`
+```json
+{
+  "videos": [
+    {
+      "id": "id de la vidéo",
+      "name": "nom de la vidéo",
+      "extention": "extention de la vidéo"
+    },
+    ...
+  ]
+}
+```
+### __Si rien ne correspond__ 
+`status:401`
+```json
+{
+  "noVideo": "Aucune vidéo trouvé."
+}
+```
