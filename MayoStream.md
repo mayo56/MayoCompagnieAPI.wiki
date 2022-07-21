@@ -110,3 +110,55 @@ Renvoie:
   "noVideo": "Aucune vidéo trouvé."
 }
 ```
+## Obtenir des vidéos (page home)
+`GET`
+```
+/videos/random
+```
+Renvoie:
+`status 200`
+```json
+{
+  "videos": [
+    {
+      "id": "id de la vidéo",
+      "name": "nom de la vidéo",
+      "extention": "extension de vidéo"
+    },
+    ...
+  ]
+}
+```
+## Obtenir d'autres vidéo (sauf celle donnés)
+`GET`
+```
+/videos/random/another
+```
+Requit:
+```json
+{
+  "videosIDs": ["id1", "id2",...]
+}
+```
+Renvoie
+### __Si ids donnés__
+`status 200`
+```json
+{
+  "videos": [
+    {
+      "id": "id de la vidéo",
+      "name": "nom de la vidéo",
+      "extention": "extension de vidéo"
+    },
+    ...
+  ]
+}
+```
+###__Si pas d'ids données__
+`status 401`
+```json
+{
+  "error": "No ids detected for send anothers videos"
+}
+```
