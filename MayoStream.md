@@ -113,7 +113,7 @@ Renvoie:
 ## Obtenir des vidéos (page home)
 `GET`
 ```
-/videos/random
+/stream/videos/random
 ```
 ### Renvoie:
 `status 200`
@@ -132,7 +132,7 @@ Renvoie:
 ## Obtenir d'autres vidéo (sauf celle donnés)
 `GET`
 ```
-/videos/random/another
+/stream/videos/random/another
 ```
 Requit:
 ```json
