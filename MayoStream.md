@@ -115,7 +115,7 @@ Renvoie:
 ```
 /videos/random
 ```
-Renvoie:
+### Renvoie:
 `status 200`
 ```json
 {
@@ -155,7 +155,7 @@ Renvoie
   ]
 }
 ```
-###__Si pas d'ids données__
+### __Si pas d'ids données__
 `status 401`
 ```json
 {
